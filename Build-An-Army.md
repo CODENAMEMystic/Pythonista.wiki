@@ -1,0 +1,4 @@
+### Description
+The purpose of this game is to build your army from a few farmers to one of an empire!
+
+_Work in progress_
