@@ -1,0 +1,1 @@
+**Notice:** I can not with 100% certaincy that all of these scripts are programmed correctly / efficiently. Please feel free to help out on editing or correcting things you find here. Thanks!
