@@ -1,1 +1,1 @@
-_Some phases may be skipped or edited in the future_
+_Feel free to use, recreate, and/share what you find here :)_
