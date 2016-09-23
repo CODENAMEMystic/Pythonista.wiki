@@ -1,4 +1,4 @@
-## Current phase: Foundation
+## Current phase: [Foundation](https://github.com/Tanner1638/Pythonista/wiki/Game-Phases)
 ### Description
 The purpose of this game is to build your army from a few farmers to one of an empire!
 
